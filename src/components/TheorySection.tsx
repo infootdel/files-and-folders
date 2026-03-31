@@ -56,7 +56,7 @@ const operations = [
     title: 'Переименование',
     icon: PenLine,
     color: 'from-violet-500 to-violet-600',
-    description: 'Изменение имени файла или папки. Для переименования нажмите на файл правой кнопкой мыши и выберите «Переименовать», или нажмите клавишу F2. Имя файла состоит из двух частей: собственного имени и расширения. Не удаляйте расширение — компьютер用它来确定 тип файла!',
+    description: 'Изменение имени файла или папки. Для переименования нажмите на файл правой кнопкой мыши и выберите «Переименовать», или нажмите клавишу F2. Имя файла состоит из двух частей: собственного имени и расширения. Не удаляйте расширение — компьютер использует его для определения типа файла!',
     example: 'Пример: Вы переименовываете «Новый документ.txt» в «дневник.txt». Расширение .txt остаётся без изменений.',
   },
   {
@@ -446,7 +446,7 @@ export default function TheorySection() {
                   </Card>
                   <Card className="border-amber-200 bg-amber-50/50">
                     <CardContent className="p-4">
-                      <h4 className="font-bold text-amber-800 mb-2">💡 Разделители路径</h4>
+                      <h4 className="font-bold text-amber-800 mb-2">💡 Разделители пути</h4>
                       <p className="text-gray-700 leading-relaxed">
                         В Windows путь разделяется обратной косой чертой <code className="bg-white px-1 rounded">\</code>, 
                         а в Linux и macOS — прямой <code className="bg-white px-1 rounded">/</code>. 
